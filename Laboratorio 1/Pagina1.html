@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stilo1.css">
+</head>
+<body>
+
+<section class="sec">
+    <header>
+        <a href="#"><img src="imagenes/oni2.png" class="logo"></a>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Contáctenos</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Productos</a></li>
+        </ul>
+    </header>
+
+    <div class="content">
+        <div class="textBox">
+            <h2>Bienvenidos</h2>
+            <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit commodi maxime
+                voluptas cumque sed dignissimos obcaecati nihil praesentium deleniti possimus veritatis, quam
+                tempore nemo adipisci, reprehenderit explicabo. Ullam, perferendis ex.
+            </p>
+        </div>
+
+        <div class="imgBox">
+            <img src="imagenes/oni1.png" class="pepsi">
+        </div>
+    </div>
+
+    <ul class="thumb">
+        <li>
+            <img 
+                src="imagenes/oni1.png" 
+                onclick="imgSlider('imagenes/pepsi001.png'); changeBgcolor('#0062be')"
+            >
+        </li>
+
+        <li>
+            <img 
+                src="imagenes/bad4.png" 
+                onclick="imgSlider('imagenes/pepsi002.png'); changeBgcolor('#e60c2c')"
+            >
+        </li>
+
+        <li>
+            <img 
+                src="imagenes/bad3.png" 
+                onclick="imgSlider('imagenes/pepsi003.png'); changeBgcolor('#1e1e1e')"
+            >
+        </li>
+    </ul>
+
+    <ul class="sci">
+        <li>
+            <a href="#"><img src="imagenes/facebook.png" alt=""></a>
+        </li>
+        <li>
+            <a href="#"><img src="imagenes/twitter.png" alt=""></a>
+        </li>
+        <li>
+            <a href="#"><img src="imagenes/instagram.png" alt=""></a>
+        </li>
+    </ul>
+</section>
+
+<script type="text/javascript">
+    function imgSlider(anything) {
+        document.querySelector(".pepsi").src = anything;
+    }
+
+    function changeBgcolor(color) {
+        const sec = document.querySelector(".sec");
+        sec.style.background = color;
+    }
+</script>
+
+</body>
+</html>
